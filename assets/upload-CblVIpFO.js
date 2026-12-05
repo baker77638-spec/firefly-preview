@@ -1,0 +1,1 @@
+import{s as e}from"./request-DV8P-Vjf.js";function t(e){return!!e&&/\.(mp4|mov|webm|m4v)(\?|$)/i.test(e)}function n(e){return!!e&&/\.(mp3|m4a|wav|aac|ogg)(\?|$)/i.test(e)}function r(t){let n=new FormData;return n.append(`file`,t),e.post(`/upload`,n,{headers:{"Content-Type":`multipart/form-data`},timeout:6e4})}export{t as n,r,n as t};

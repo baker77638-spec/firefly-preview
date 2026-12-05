@@ -1,0 +1,1 @@
+var e=`/firefly-preview/illustrations/course-picture-book.jpg`,t=`/firefly-preview/illustrations/course-eloquence.jpg`;export{e as n,t};

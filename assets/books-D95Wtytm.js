@@ -1,0 +1,1 @@
+import{c as e,o as t}from"./request-DV8P-Vjf.js";import{t as n}from"./crud-CTMauNbA.js";var r={...n(`/admin/books`),scan:e=>t(`/admin/books/scan/${encodeURIComponent(e)}`,void 0,{silent:!0}),adjustStock:(t,n)=>e(`/admin/books/${t}/stock`,n),batchImport:t=>e(`/admin/books/batch-import`,{books:t})};export{r as t};

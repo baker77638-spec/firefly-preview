@@ -1,0 +1,1 @@
+var e=`/firefly-preview/logo-wide.jpg`;export{e as t};

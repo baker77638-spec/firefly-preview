@@ -1,0 +1,1 @@
+var e=`/firefly-preview/mascot.jpg`;export{e as t};
