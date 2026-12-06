@@ -1,1 +1,0 @@
-import{c as e,l as t,o as n}from"./request-BnYdBNDP.js";var r={list:e=>n(`/admin/orders`,e),create:t=>e(`/admin/orders`,t),pay:(e,n)=>t(`/admin/orders/${e}/pay`,{payMethod:n}),complete:e=>t(`/admin/orders/${e}/complete`),cancel:e=>t(`/admin/orders/${e}/cancel`)};export{r as t};
