@@ -1,1 +1,0 @@
-import{l as e}from"./request-BOQ8uO47.js";import{t}from"./crud-Dru7KShc.js";var n={...t(`/admin/parents`),resetPassword:(t,n)=>e(`/admin/parents/${t}/password`,{password:n})};export{n as t};
