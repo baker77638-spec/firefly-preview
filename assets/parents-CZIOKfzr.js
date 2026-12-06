@@ -1,1 +1,0 @@
-import{l as e}from"./request-DV8P-Vjf.js";import{t}from"./crud-CTMauNbA.js";var n={...t(`/admin/parents`),resetPassword:(t,n)=>e(`/admin/parents/${t}/password`,{password:n})};export{n as t};

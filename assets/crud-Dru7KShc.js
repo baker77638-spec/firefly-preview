@@ -1,0 +1,1 @@
+import{a as e,c as t,l as n,o as r}from"./request-BOQ8uO47.js";function i(i){return{list:e=>r(i,e),detail:e=>r(`${i}/${e}`),create:e=>t(i,e),update:(e,t)=>n(`${i}/${e}`,t),remove:t=>e(`${i}/${t}`)}}export{i as t};

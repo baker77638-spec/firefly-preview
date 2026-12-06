@@ -1,0 +1,1 @@
+import{o as e}from"./request-BOQ8uO47.js";import{t}from"./crud-Dru7KShc.js";var n={...t(`/admin/cards`),lookup:t=>e(`/admin/cards/lookup/${encodeURIComponent(t)}`,void 0,{silent:!0})};export{n as t};

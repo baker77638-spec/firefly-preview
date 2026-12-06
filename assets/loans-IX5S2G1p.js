@@ -1,0 +1,1 @@
+import{c as e,l as t,o as n}from"./request-BOQ8uO47.js";var r={list:e=>n(`/admin/loans`,e),borrow:t=>e(`/admin/loans/borrow`,t),pickup:e=>t(`/admin/loans/${e}/pickup`),return:e=>t(`/admin/loans/${e}/return`),renew:e=>t(`/admin/loans/${e}/renew`),cancel:e=>t(`/admin/loans/${e}/cancel`),returnByCode:t=>e(`/admin/loans/return-by-code`,{bookCode:t})};export{r as t};
