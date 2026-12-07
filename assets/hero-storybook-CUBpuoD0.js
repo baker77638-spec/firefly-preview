@@ -1,1 +1,0 @@
-var e=`/firefly-preview/illustrations/hero-storybook.jpg`;export{e as t};

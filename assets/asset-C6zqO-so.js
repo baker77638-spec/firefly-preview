@@ -1,1 +1,0 @@
-function e(e){return e?/^(https?:|data:|blob:)/.test(e)?e:`/firefly-preview/${e.replace(/^\//,``)}`:``}export{e as t};
