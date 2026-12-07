@@ -1,0 +1,1 @@
+import{H as e,R as t,U as n,ot as r}from"./core-vendor-UazLMmV8.js";/* empty css             */import{t as i}from"./PortalLogin-AhEiyK1a.js";var a={class:`site`},o=n({__name:`Login`,setup(n){return(n,o)=>(r(),t(`div`,a,[e(i,{"default-tab":`staff`})]))}});export{o as default};
