@@ -1,1 +1,0 @@
-import{t as e}from"./crud-Djg5EQW_.js";var t=e(`/admin/courses`);export{t};
